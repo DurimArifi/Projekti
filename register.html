@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krijo llogari - Inkuadrohu</title>
+  <link rel="stylesheet" href="register.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="brand">Inkuadrohu</a>
+    <nav class="nav-links">
+      <a href="#">Exploro</a>
+      <a href="#">Posto</a>
+      <a href="#">Kyçu</a>
+      <a href="#" class="active">Regjistrohu</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <form class="register-card" action="#" method="post">
+      <h1>Krijo llogari</h1>
+
+      <div class="field">
+        <label for="name">Emri ose emri i organizatës</label>
+        <input id="name" name="name" type="text" />
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" />
+      </div>
+
+      <div class="field">
+        <label for="password">Fjalëkalimi</label>
+        <input id="password" name="password" type="password" />
+      </div>
+
+      <div class="field">
+        <label for="confirm-password">Konfirmo fjalëkalimin</label>
+        <input id="confirm-password" name="confirm_password" type="password" />
+      </div>
+
+      <div class="field">
+        <span class="field-label">Unë jam</span>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="account_type" value="individual" checked />
+            <span>Individ</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="account_type" value="organization" />
+            <span>Kompani ose fondacion</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="referral">Si na njohe?</label>
+        <select id="referral" name="referral">
+          <option value="shok" selected>Shok</option>
+          <option value="rrjete-sociale">Rrjete sociale</option>
+          <option value="tjeter">Tjetër</option>
+        </select>
+      </div>
+
+      <div class="field checkbox-field">
+        <label class="checkbox-option">
+          <input type="checkbox" name="terms" required />
+          <span>Pranoj kushtet e përdorimit</span>
+        </label>
+      </div>
+
+      <button type="submit" class="submit-btn">Regjistrohu</button>
+
+      <p class="login-prompt">
+        Ke tashmë llogari? <a href="#">Kyçu</a>
+      </p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    Inkuadrohu - ide, ekipe dhe mbështetje
+  </footer>
+</body>
+</html>
