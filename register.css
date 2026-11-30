@@ -104,3 +104,98 @@ body {
   font-size: 0.92rem;
   outline: none;
 }
+
+.field input[type="text"]:focus,
+.field input[type="email"]:focus,
+.field input[type="password"]:focus,
+.field select:focus {
+  border-color: #79b8e8;
+}
+
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background-color: #262624;
+  border: 1px solid #3b3b37;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.radio-option {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 0 !important;
+  cursor: pointer;
+  color: #e6e5e0 !important;
+  font-size: 0.88rem !important;
+}
+
+.radio-option input[type="radio"] {
+  accent-color: #8cc5f0;
+  cursor: pointer;
+}
+
+.checkbox-field {
+  margin-top: 18px;
+  margin-bottom: 18px;
+}
+
+.checkbox-option {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0 !important;
+  cursor: pointer;
+  color: #d3d1ca !important;
+  font-size: 0.85rem !important;
+}
+
+.checkbox-option input[type="checkbox"] {
+  accent-color: #8cc5f0;
+  cursor: pointer;
+}
+
+.submit-btn {
+  background-color: #8ec7f2;
+  color: #14171a;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #a3d3f6;
+}
+
+.login-prompt {
+  margin-top: 22px;
+  font-size: 0.85rem;
+  color: #c8c6bf;
+}
+
+.login-prompt a {
+  color: #8ec7f2;
+  text-decoration: underline;
+}
+
+.login-prompt a:hover {
+  color: #b4dcf8;
+}
+
+.footer {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto 20px;
+  padding: 16px 24px;
+  text-align: center;
+  background-color: #20201e;
+  border: 1px solid #30302d;
+  border-radius: 10px;
+  color: #c8c6bf;
+  font-size: 0.85rem;
+}
