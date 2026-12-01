@@ -48,6 +48,12 @@ body {
   flex-wrap: wrap;
 }
 
+/* LINKU I FAQES AKTIVE */
+.navbar nav a.active {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
 /* MAIN DHE TITULLI INTRO */
 main {
   flex: 1;
