@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posto - Inkuadrohu</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="post-project.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html">Inkuadrohu</a>
+        <nav>
+            <a href="index.html">Exploro</a>
+            <a href="post-project.html" class="active">Posto</a>
+            <a href="login.html">Kyçu</a>
+            <a href="register.html">Regjistrohu</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Posto një projekt</h1>
+            <p>Trego çfarë po ndërton dhe çfarë të nevojitet.</p>
+        </section>
+
+        <section class="post-layout">
+            <article class="post-form">
+                <form>
+                    <label>Titulli i projektit
+                        <input class="post-input" type="text" name="titulli" required>
+                    </label>
+
+                    <label>Përshkrim i shkurtër
+                        <input class="post-input" type="text" name="shkurter" required>
+                    </label>
+
+                    <label>Përshkrimi i plotë
+                        <textarea class="post-input" name="plote" rows="5"></textarea>
+                    </label>
+
+                    <label>Kategoria
+                        <select class="post-input" name="kategoria">
+                            <option>Mjedis</option>
+                            <option>Arsim</option>
+                            <option>Shëndetësi</option>
+                            <option>Teknologji</option>
+                        </select>
+                    </label>
+
+                    <fieldset>
+                        <legend>Çfarë kërkon projekti</legend>
+                        <label><input type="checkbox" name="kerkon" value="ekip"> Anëtarë ekipi</label>
+                        <label><input type="checkbox" name="kerkon" value="mbeshtetje"> Mbështetje</label>
+                    </fieldset>
+
+                    <label>Email kontakti
+                        <input class="post-input" type="email" name="email" required>
+                    </label>
+
+                    <button class="button" type="submit">Posto projektin</button>
+                </form>
+            </article>
+
+            <aside class="post-tips">
+                <h2>Këshilla për një postim të mirë</h2>
+                <ul>
+                    <li>Shkruaj një titull të qartë.</li>
+                    <li>Thuaj çfarë roli ose mbështetjeje të duhet.</li>
+                    <li>Lër një email që e kontrollon.</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer>Inkuadrohu &ndash; ide, ekipe dhe mbështetje</footer>
+</body>
+
+</html>
