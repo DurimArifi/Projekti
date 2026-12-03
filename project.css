@@ -1,0 +1,100 @@
+/* DETAJET E PROJEKTIT */
+
+.project-back {
+  display: inline-block;
+  margin: 16px 0;
+  color: #7aa7d6;
+}
+
+.project-layout {
+  display: none;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.project-layout:has(:target) {
+  display: flex;
+}
+
+.project-main {
+  flex: 2 1 420px;
+  padding: 20px;
+  border: 1px solid #343b42;
+  border-radius: 14px;
+}
+
+.project-main h1 {
+  margin: 0 0 12px;
+}
+
+.project-main img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.project-main h2,
+.project-info h2,
+.project-apply h2 {
+  margin: 20px 0 8px;
+  font-size: 1.2rem;
+}
+
+.project-info {
+  flex: 1 1 220px;
+  padding: 20px;
+  border: 1px solid #343b42;
+  border-radius: 14px;
+}
+
+.project-info h2 {
+  margin-top: 0;
+}
+
+.project-info dt {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #aab1b8;
+}
+
+.project-info dd {
+  margin: 0 0 12px;
+}
+
+.project-apply {
+  padding: 20px;
+  border: 1px solid #343b42;
+  border-radius: 14px;
+}
+
+.project-apply h2 {
+  margin-top: 0;
+}
+
+.project-apply form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.project-apply fieldset {
+  border: 1px solid #343b42;
+  border-radius: 8px;
+}
+
+.project-apply fieldset label {
+  display: inline-block;
+  margin-right: 14px;
+}
+
+.project-apply .button {
+  align-self: flex-start;
+  border: 0;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}

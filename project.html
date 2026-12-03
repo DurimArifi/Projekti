@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detajet e projekteve - Inkuadrohu</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html">Inkuadrohu</a>
+        <nav>
+            <a href="index.html" class="active">Exploro</a>
+            <a href="post-project.html">Posto</a>
+            <a href="login.html">Kyçu</a>
+            <a href="register.html">Regjistrohu</a>
+        </nav>
+    </header>
+
+    <main>
+        <a class="project-back" href="index.html">&lsaquo; Kthehu te Exploro</a>
+
+        <!-- PROJEKTI 1: AI -->
+        <section class="project-layout">
+            <article class="project-main" id="ai">
+                <h1>Projekte me AI</h1>
+                <img src="Images/image1.jpg" alt="Njerëz që punojnë para kompjuterëve">
+
+                <h2>Rreth projektit</h2>
+                <p>Po ndërtojmë një grup studentësh që mëson si funksionojnë modelet e AI-së dhe mësimi i makinës (ML). Çdo javë provojmë një model të vogël dhe e shpjegojmë me fjalë të thjeshta.</p>
+
+                <h2>Çfarë kërkojmë</h2>
+                <ul>
+                    <li>Dy studentë që dinë Python</li>
+                    <li>Një person që shkruan dokumentacionin</li>
+                    <li>Një kompjuter për provat</li>
+                </ul>
+            </article>
+
+            <aside class="project-info">
+                <h2>Fakte të shpejta</h2>
+                <dl>
+                    <dt>Kategoria</dt>
+                    <dd>Teknologji</dd>
+                    <dt>Vendndodhja</dt>
+                    <dd>Bujanoc</dd>
+                    <dt>Faza</dt>
+                    <dd>Ide dhe prova të para</dd>
+                    <dt>Postuar nga</dt>
+                    <dd>Ekip prej 3 studentësh</dd>
+                    <dt>Kontakti</dt>
+                    <dd>ekipi@shembull.com</dd>
+                </dl>
+            </aside>
+        </section>
+
+                <!-- PROJEKTI 3: TREG PËR ZEJTARË -->
+        <section class="project-layout">
+            <article class="project-main" id="Zejtare">
+                <h1>Treg online për zejtarë</h1>
+                <img src="Images/WoodWork.jpg" alt="Duar që punojnë me dru">
+
+                <h2>Rreth projektit</h2>
+                <p>Shumë zejtarë të vegjël, si marangozë dhe poçarë, nuk kanë ku t'i shesin punimet jashtë qytetit të tyre. Po ndërtojmë një faqe të thjeshtë ku secili shfaq punimet dhe i shet online.</p>
+
+                <h2>Çfarë kërkojmë</h2>
+                <ul>
+                    <li>Një zhvillues web</li>
+                    <li>Një fotograf për punimet</li>
+                    <li>Zejtarë që duan të hyjnë në faqe</li>
+                </ul>
+            </article>
+
+            <aside class="project-info">
+                <h2>Fakte të shpejta</h2>
+                <dl>
+                    <dt>Kategoria</dt>
+                    <dd>Zanate</dd>
+                    <dt>Vendndodhja</dt>
+                    <dd>Bujanoc</dd>
+                    <dt>Faza</dt>
+                    <dd>Ide dhe skica të para</dd>
+                    <dt>Postuar nga</dt>
+                    <dd>Ekip prej 2 studentësh</dd>
+                    <dt>Kontakti</dt>
+                    <dd>zejtaret@shembull.com</dd>
+                </dl>
+            </aside>
+        </section>
+
+        <!-- PROJEKTI 2: FILTRA UJI -->
+        <section class="project-layout">
+            <article class="project-main" id="FiltraUji">
+                <h1>Filtra uji për fshatra</h1>
+                <img src="Images/WaterFilter.jpg" alt="Filtër uji në një shtëpi">
+
+                <h2>Rreth projektit</h2>
+                <p>Në disa fshatra uji i çesmës nuk është i sigurt për pije. Po ndërtojmë filtra të lirë nga materiale vendase, që vendosen në shtëpi dhe e pastrojnë ujin.</p>
+
+                <h2>Çfarë kërkojmë</h2>
+                <ul>
+                    <li>Dikë që di të ndërtojë dhe testojë filtrat</li>
+                    <li>Një fondacion që mbështet kostot e materialeve</li>
+                    <li>Vullnetarë që i shpërndajnë filtrat nëpër shtëpi</li>
+                </ul>
+            </article>
+
+            <aside class="project-info">
+                <h2>Fakte të shpejta</h2>
+                <dl>
+                    <dt>Kategoria</dt>
+                    <dd>Shëndetësi</dd>
+                    <dt>Vendndodhja</dt>
+                    <dd>Fshatrat e Preshevës</dd>
+                    <dt>Faza</dt>
+                    <dd>Prototipi i parë</dd>
+                    <dt>Postuar nga</dt>
+                    <dd>Grup vullnetarësh</dd>
+                    <dt>Kontakti</dt>
+                    <dd>uji@shembull.com</dd>
+                </dl>
+            </aside>
+        </section>
+
+        <!-- FORMA E VETME E APLIKIMIT -->
+        <section class="project-apply">
+            <h2>Apliko ose ofro mbështetje</h2>
+            <form>
+                <label>Për cilin projekt?
+                    <select class="field" name="projekti">
+                        <option>Projekte me AI</option>
+                        <option>Filtra uji për fshatra</option>
+                    </select>
+                </label>
+
+                <label>Emri i plotë
+                    <input class="field" type="text" name="emri" required>
+                </label>
+
+                <label>Email
+                    <input class="field" type="email" name="email" required>
+                </label>
+
+                <fieldset>
+                    <legend>Unë jam</legend>
+                    <label><input type="radio" name="kush" checked> Person që dëshiron të bashkohet</label>
+                    <label><input type="radio" name="kush"> Kompani ose fondacion që ofron mbështetje</label>
+                </fieldset>
+
+                <label>Si mund të ndihmosh?
+                    <select class="field" name="ndihma">
+                        <option>Bashkohem në ekip</option>
+                        <option>Mentorim</option>
+                        <option>Pajisje ose hapësirë</option>
+                        <option>Financim</option>
+                        <option>Tjetër</option>
+                    </select>
+                </label>
+
+                <label>Mesazhi
+                    <textarea class="field" name="mesazhi" rows="4"></textarea>
+                </label>
+
+                <button class="button" type="submit">Dërgo aplikimin</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>Inkuadrohu &ndash; ide, ekipe dhe mbështetje</footer>
+</body>
+
+</html>
