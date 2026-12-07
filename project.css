@@ -98,3 +98,21 @@
   font-size: 1rem;
   cursor: pointer;
 }
+
+.project-apply .field {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #e8eaed;
+  background-color: #15181b;
+  border: 1px solid #343b42;
+  border-radius: 8px;
+}
+
+.project-apply .field:focus {
+  outline: 2px solid #7aa7d6;
+  outline-offset: 2px;
+}
