@@ -8,12 +8,12 @@
 </head>
 <body>
   <header class="navbar">
-    <a href="#" class="brand">Inkuadrohu</a>
+    <a href="index.html" class="brand">Inkuadrohu</a>
     <nav class="nav-links">
-      <a href="#">Exploro</a>
-      <a href="#">Posto</a>
-      <a href=" ">Kyçu</a>
-      <a href="#" class="active">Regjistrohu</a>
+      <a href="index.html">Exploro</a>
+      <a href="post-project.html">Posto</a>
+      <a href="login.html">Kyçu</a>
+      <a href="register.html" class="active">Regjistrohu</a>
     </nav>
   </header>
 
@@ -23,22 +23,22 @@
 
       <div class="field">
         <label for="name">Emri ose emri i organizatës</label>
-        <input id="name" name="name" type="text" />
+        <input id="name" name="name" type="text" required />
       </div>
 
       <div class="field">
         <label for="email">Email</label>
-        <input id="email" name="email" type="email" />
+        <input id="email" name="email" type="email" required />
       </div>
 
       <div class="field">
         <label for="password">Fjalëkalimi</label>
-        <input id="password" name="password" type="password" />
+        <input id="password" name="password" type="password" required />
       </div>
 
       <div class="field">
         <label for="confirm-password">Konfirmo fjalëkalimin</label>
-        <input id="confirm-password" name="confirm_password" type="password" />
+        <input id="confirm-password" name="confirm_password" type="password" required />
       </div>
 
       <div class="field">
@@ -48,6 +48,7 @@
             <input type="radio" name="account_type" value="individual" checked />
             <span>Individ</span>
           </label>
+
           <label class="radio-option">
             <input type="radio" name="account_type" value="organization" />
             <span>Kompani ose fondacion</span>
@@ -74,7 +75,7 @@
       <button type="submit" class="submit-btn">Regjistrohu</button>
 
       <p class="login-prompt">
-        Ke tashmë llogari? <a href="#">Kyçu</a>
+        Ke tashmë llogari? <a href="login.html">Kyçu</a>
       </p>
     </form>
   </main>
