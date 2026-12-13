@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -87,39 +88,6 @@ main {
   margin: 0;
 }
 
-/* FILTRAT */
-.filters {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 22px;
-}
-
-.filters > * {
-  flex: 1 1 180px;
-}
-
-.filters input,
-.filters select {
-  font: inherit;
-  color: #e8eaed;
-  background-color: #15181b;
-  border: 1px solid #343b42;
-  border-radius: 8px;
-  padding: 9px 10px;
-  width: 100%;
-}
-
-.filters input::placeholder {
-  color: #aab1b8;
-}
-
-.filters input:focus,
-.filters select:focus {
-  outline: 2px solid #7aa7d6;
-  outline-offset: 2px;
-}
-
 /* POSTIMET HOME PAGE */
 
 .projekt {
@@ -182,10 +150,10 @@ main {
   text-decoration: none;
 }
 
-  .box-top {
+.box-top {
   height: 150px;
   overflow: hidden;
-  }
+}
 
 .box-top img {
   width: 100%;
